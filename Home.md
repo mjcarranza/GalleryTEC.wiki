@@ -1,1 +1,1 @@
-Welcome to the GalleryTEC wiki!
+Bienvenido a la wiki de GalleryTEC!
