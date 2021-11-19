@@ -23,11 +23,11 @@ Para cada imagen es necesario, como mínimo, gestionar la siguiente información
 Para la información que se almacena en cada bloque de los discos del RAID (partes de la imagen) debe utilizarse el algoritmo de compresión Huffman Code. Cada vez que se desea acceder a esta información debe descomprimirse usando el mismo algoritmo.
 
 En relación a la gestión de las galerías, la aplicación debe permitir:
-➔ Agregar, editar o eliminar galerías. Si se elimina una galería, se eliminan todas las imágenes de la galería y se debe eliminar toda la metadata asociada a las imágenes de la galería.
-➔ Agregar, editar o eliminar imágenes en las galerías. Cuando se elimina una imagen también debe eliminarse la metadata asociada a la imagen.
-➔ Visualizar imagen. Para lo cual debe mostrar la imagen, aunque se pierda un disco (carpeta del RAID). Lo anterior haciendo uso de la técnica de XOR del RAID 5.
+* Agregar, editar o eliminar galerías. Si se elimina una galería, se eliminan todas las imágenes de la galería y se debe eliminar toda la metadata asociada a las imágenes de la galería.
+* Agregar, editar o eliminar imágenes en las galerías. Cuando se elimina una imagen también debe eliminarse la metadata asociada a la imagen.
+* Visualizar imagen. Para lo cual debe mostrar la imagen, aunque se pierda un disco (carpeta del RAID). Lo anterior haciendo uso de la técnica de XOR del RAID 5.
 
 En relación con la metadata de cada imagen, la aplicación debe permitir:
-➔ Agregar metadata.
-➔ Consultar metadata.
-➔ Modificar metadata.
+*  Agregar metadata.
+*  Consultar metadata.
+*  Modificar metadata.
