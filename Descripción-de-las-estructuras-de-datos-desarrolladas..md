@@ -13,3 +13,5 @@ MongoDB es un programa de gestión de bases de datos NoSQL de código abierto. N
 # RAID 5
 El RAID 5 es un popular subsistema de disco o unidad de estado sólido (SSD) que aumenta la seguridad al calcular los datos de paridad y aumentar la velocidad al intercalar datos en tres o más unidades (creación de bandas).
 
+[[https://github.com/mjcarranza/GalleryTEC/blob/main/Wiki/Raid5Example.png]]
+
