@@ -7,3 +7,5 @@ Qt es un Framework utilizado para crear interfaces de usuario y aplicaciones mul
 
 # MongoDB
 MongoDB es un programa de gestión de bases de datos NoSQL de código abierto. NoSQL se utiliza como alternativa a las bases de datos relacionales tradicionales. Las bases de datos NoSQL son bastante útiles para trabajar con grandes conjuntos de datos distribuidos. MongoDB es una herramienta que puede administrar información orientada a documentos, almacenar o recuperar información.
+
+[[https://github.com/mjcarranza/GalleryTEC/blob/main/Wiki/MongodbExample.png]]
