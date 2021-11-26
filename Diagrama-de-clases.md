@@ -1,1 +1,1 @@
-.
+[[https://github.com/mjcarranza/GalleryTEC/blob/main/Wiki/Diagrama%20en%20blanco%20-%20Clase%20UML.png]]
